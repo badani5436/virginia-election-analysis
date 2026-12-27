@@ -1,5 +1,7 @@
 # Virginia's 2024 Presidential Shift
 
+By Husaina Badani
+
 A reproducible, locality-level analysis of how Virginia's presidential election
 results changed between 2020 and 2024. The interactive article compares the
 Democratic-minus-Republican vote margin across all 133 counties and independent
@@ -7,11 +9,10 @@ cities, with a closer look at five selected Northern Virginia localities.
 
 ## Interactive article
 
-Once GitHub Pages is enabled for this repository, the article will be at:
-
 **https://badani5436.github.io/virginia-election-analysis/**
 
-The site files are in `docs/`, which is also the GitHub Pages publishing folder.
+The website files (`index.html`, `styles.css`, `app.js`, `analysis.js`) are in the
+main folder of the GitHub repository.
 
 ## Method and code
 
@@ -19,9 +20,8 @@ The site files are in `docs/`, which is also the GitHub Pages publishing folder.
   locality totals (not the precinct rows), and calculates changes in vote
   counts and Democratic-minus-Republican margins.
 - `verify.py`: independently reconciles the output with the original files.
-- `data/`: unmodified source CSVs and the derived locality table.
-- `docs/`: the published HTML, CSS, JavaScript, analysis output and a complete
-  reproducibility download.
+- `data/`: the unmodified source CSVs that both scripts read.
+- `docs/`: created by `analyze.py` to hold the regenerated output.
 
 Python 3.9+ is required; no third-party packages are needed. To reproduce the
 data outputs from the raw CSVs:
@@ -58,20 +58,5 @@ turnout. Geographic changes do not identify individual voter behavior or prove
 why results changed. The five-locality grouping is a chosen analytical subset,
 not an official definition of Northern Virginia.
 
-This is an independent portfolio project and is not affiliated with The New
-York Times or the Virginia Department of Elections.
-
-## Publish to GitHub Pages
-
-1. On GitHub, create a **public** repository called
-   `virginia-election-analysis` under `badani5436`.
-2. Upload all files and folders **inside the extracted package** to the root of
-   the repository, keeping `docs/` and `data/` as folders.
-3. Commit the upload to the `main` branch.
-4. Open **Settings → Pages → Build and deployment**.
-5. Choose **Deploy from a branch**, select branch **main**, folder **/docs**,
-   and click **Save**.
-6. After the build finishes, check the address above in a private/incognito
-   browser window. Make sure both the charts and download links work.
-
-This GitHub Pages setup uses no paid hosting and no custom domain.
+This is an independent project and is not affiliated with the Virginia
+Department of Elections.
